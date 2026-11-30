@@ -1,0 +1,2 @@
+Demonstration file 2 of 3.
+Edit this file after creating the baseline to see [MODIFIED].

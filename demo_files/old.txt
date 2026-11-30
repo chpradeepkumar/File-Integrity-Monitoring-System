@@ -1,0 +1,2 @@
+Demonstration file 3 of 3.
+Delete this file after creating the baseline to see [DELETED].

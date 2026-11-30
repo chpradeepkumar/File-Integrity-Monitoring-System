@@ -1,0 +1,31 @@
+========================================================
+ FILE INTEGRITY MONITORING SYSTEM
+       PYTHON + SHA-256
+========================================================
+Project         : File Integrity Monitoring System Using Python and SHA-256 Hashing
+Scan timestamp  : 2026-11-30T10:42:19+05:30
+Selected folder : C:\Users\hp\AppData\Local\Temp\opencode\fim_demo
+Files scanned   : 3
+
+UNCHANGED FILES (1)
+[OK] notes.txt
+
+MODIFIED FILES (1)
+[MODIFIED] report.txt
+
+ADDED FILES (1)
+[ADDED] new.txt
+
+DELETED FILES (1)
+[DELETED] old.txt
+
+ERRORS / INACCESSIBLE FILES (0)
+
+FINAL SCAN SUMMARY
+  Status: COMPLETED
+  Unchanged: 1
+  Modified: 1
+  Added: 1
+  Deleted: 1
+  Inaccessible: 0
+========================================================

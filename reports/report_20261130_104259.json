@@ -1,0 +1,23 @@
+{
+  "added_files": [],
+  "deleted_files": [],
+  "errors": [],
+  "final_summary": {
+    "added": 0,
+    "deleted": 0,
+    "inaccessible": 0,
+    "modified": 0,
+    "status": "COMPLETED",
+    "unchanged": 3
+  },
+  "modified_files": [],
+  "project_title": "File Integrity Monitoring System Using Python and SHA-256 Hashing",
+  "scan_timestamp": "2026-11-30T10:42:59+05:30",
+  "selected_folder": "C:\\Users\\hp\\File-Integrity-Monitoring-System\\sample_files",
+  "total_files_scanned": 3,
+  "unchanged_files": [
+    "example.txt",
+    "notes.txt",
+    "report.txt"
+  ]
+}

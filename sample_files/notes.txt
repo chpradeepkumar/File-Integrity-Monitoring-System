@@ -1,0 +1,4 @@
+File Integrity Monitoring System - sample file.
+
+This file is used to demonstrate an unchanged file.
+Its SHA-256 hash stays the same until the content is edited.

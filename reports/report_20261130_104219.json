@@ -1,0 +1,27 @@
+{
+  "added_files": [
+    "new.txt"
+  ],
+  "deleted_files": [
+    "old.txt"
+  ],
+  "errors": [],
+  "final_summary": {
+    "added": 1,
+    "deleted": 1,
+    "inaccessible": 0,
+    "modified": 1,
+    "status": "COMPLETED",
+    "unchanged": 1
+  },
+  "modified_files": [
+    "report.txt"
+  ],
+  "project_title": "File Integrity Monitoring System Using Python and SHA-256 Hashing",
+  "scan_timestamp": "2026-11-30T10:42:19+05:30",
+  "selected_folder": "C:\\Users\\hp\\AppData\\Local\\Temp\\opencode\\fim_demo",
+  "total_files_scanned": 3,
+  "unchanged_files": [
+    "notes.txt"
+  ]
+}

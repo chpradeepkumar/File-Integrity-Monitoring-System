@@ -1,0 +1,3 @@
+Monthly integrity report - sample file.
+
+Edit this file during the demonstration to see the MODIFIED status.

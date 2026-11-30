@@ -1,0 +1,15 @@
+{
+  "algorithm": "sha256",
+  "baseline_version": "1.0",
+  "created_at": "2026-11-30T10:42:59+05:30",
+  "errors": [],
+  "file_count": 3,
+  "files": {
+    "example.txt": "afcb365e22daab9b5489332511bef7b490d9db94615fb76d338f043e20166365",
+    "notes.txt": "300bfe544c7ba9adc0055d53056dbaedfe8c272ca26ce20990e6334cb7720f50",
+    "report.txt": "8514f47691066404451762f96de02f0d2b2c5238e7cab41ae499029472390184"
+  },
+  "inaccessible_count": 0,
+  "monitored_folder": "C:\\Users\\hp\\File-Integrity-Monitoring-System\\sample_files",
+  "project_title": "File Integrity Monitoring System Using Python and SHA-256 Hashing"
+}
